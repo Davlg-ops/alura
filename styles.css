@@ -1,0 +1,23 @@
+body {
+    background: rgb(31, 22, 106);
+    color:whitesmoke
+}
+header{
+    font-size: 60px;
+    border-bottom: solid 4px red;
+    padding: 20px;
+}
+.chamada {
+    background-color: rgb(54, 54, 162);
+    padding-top: 45px;
+    padding-bottom: 45px;
+    display: flex;
+    justify-content: center;
+}
+.chamada-texto {
+    margin: 5%;
+    max-width: 30%;
+}
+img{
+    height: 393px;
+}
